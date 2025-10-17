@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".",
+			"name": "Kalium"
+		},
+		{
+			"path": "../../..",
+			"name": "WordPress Root"
+		}
+	],
+	"settings": {}
+}
